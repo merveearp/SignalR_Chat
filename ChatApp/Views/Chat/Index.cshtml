@@ -1,0 +1,28 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<script src="~/lib/microsoft/signalr/dist/browser/signalr.min.js"></script>
+
+
+<h1>SignalR Chat</h1>
+
+<div class="card text-center">
+    <div class="card-body">
+
+        <input type="text" id="userInput" placeholder="Kullanıcı Adı" class="form-control" />
+        <br />
+        <textarea id="messageInput" placeholder="Mesajınızı Yazın" class="form-control"></textarea>
+        <br />
+        <button id="sendButton" class="btn btn-outline-success">Gönder</button>
+
+    </div>
+</div>
+
+
+<ul id="messageList"></ul>
+
+
+<script src="~/js/chat.js"></script>
